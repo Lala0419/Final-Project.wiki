@@ -9,3 +9,4 @@ As a user I can:
 - view services
 - view testimonials
 - view works so far, comparisons of before and after
+- sign up for a newsletter by inputting my first name, last name, and email
